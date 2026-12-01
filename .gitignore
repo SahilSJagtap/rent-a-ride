@@ -1,0 +1,30 @@
+# Frontend
+node_modules/
+dist/
+build/
+
+# Backend
+target/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local backend configuration
+application-local.properties
+application-local.yml
+# Run configurations
+.run/

@@ -1,0 +1,12 @@
+package com.rentaride.entity;
+
+public enum AuditAction {
+    COMMISSION_RATE_CHANGED,
+    FINANCIAL_RECORDED,
+    REFUND_RECORDED,
+    ADJUSTMENT_CREATED,
+    PAYOUT_INITIATED,
+    PAYOUT_PAID,
+    PAYOUT_FAILED,
+    PAYOUT_RETRIED
+}
