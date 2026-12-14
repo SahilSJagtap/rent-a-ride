@@ -139,6 +139,4 @@ Add images to `docs/` and link them here, for example:
 ![Home page](docs/home.png)
 ```
 
-## License
 
-Add a license of your choice (for example MIT) before making the repository public.
